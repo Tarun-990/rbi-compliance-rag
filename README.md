@@ -58,7 +58,6 @@ To know if an AI compliance assistant is actually trustworthy, we score every ve
 * **Chunking & Parsing:** LlamaIndex (`MarkdownNodeParser` + `SentenceSplitter`)
 * **Frontend Dashboard:** Streamlit
 
----
 
 ## 📂 Project Structure
 
@@ -78,35 +77,48 @@ rbi-compliance-rag/
     ├── ingest_v1.py         # v1 header-aware chunking & indexing (414 chunks)
     ├── retriever.py         # Unified retriever supporting v0, v1, v2, and v3
     └── generator.py         # Grounded Gemini answer generation with citations
+```
 
+---
 
+## 🚀 Quickstart
 
-
-    🚀 Quickstart
-1. Clone & install dependencies
-Bash
-git clone [https://github.com/](https://github.com/)<your-username>/rbi-compliance-rag.git
+### 1. Clone & install dependencies
+```bash
+git clone https://github.com/Tarun-990/rbi-compliance-rag.git
 cd rbi-compliance-rag
 python -m venv venv
 venv\Scripts\activate   # On macOS/Linux: source venv/bin/activate
 pip install -r requirements.txt
-2. Add your Gemini API key
-Create a .env file in the project root:
+```
 
-Code snippet
+### 2. Add your Gemini API key
+Create a `.env` file in the project root:
+```env
 GEMINI_API_KEY=your_api_key_here
-3. Launch the Streamlit app
-Bash
+```
+
+### 3. Launch the Streamlit app
+```bash
 streamlit run app.py
-4. (Optional) Re-run evaluations
-Bash
+```
+
+### 4. (Optional) Re-run evaluations
+```bash
 python -m eval.run_ragas --mode v0
 python -m eval.run_ragas --mode v1
 python -m eval.run_ragas --mode v2
 python -m eval.run_ragas --mode v3
-📸 Sample Output
-Q: What is the minimum tenure for the appointment of the Chief Compliance Officer (CCO)?
+```
 
-A: Based on the provided RBI regulatory documents, the Chief Compliance Officer (CCO) shall ordinarily be appointed or designated for a fixed tenure of not less than three years and shall be eligible for reappointment.
+---
 
-Sources: rbi_asset_reconstruction_companies___2nd_amendment_2026, rbi_credit_information_companies_2026, rbi_all_india_finance_institutions_miscellaneous_2026, rbi_small_finance_banks_governance_2nd_amendment_2025
+## 📸 Sample Output
+
+> **Q:** *What is the minimum tenure for the appointment of the Chief Compliance Officer (CCO)?*
+>
+> **A:** *Based on the provided RBI regulatory documents, the Chief Compliance Officer (CCO) shall ordinarily be appointed or designated for a fixed tenure of not less than three years and shall be eligible for reappointment.*
+>
+> **Sources:** `rbi_asset_reconstruction_companies___2nd_amendment_2026`, `rbi_credit_information_companies_2026`, `rbi_all_india_finance_institutions_miscellaneous_2026`, `rbi_small_finance_banks_governance_2nd_amendment_2025`
+---
+
