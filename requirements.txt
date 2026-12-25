@@ -1,0 +1,21 @@
+# Parsing & Orchestration
+pymupdf4llm>=0.0.17
+llama-index-core>=0.12.0
+llama-index-embeddings-huggingface>=0.4.0
+llama-index-vector-stores-qdrant>=0.4.0
+
+# Retrieval & Reranking
+qdrant-client>=1.12.0
+rank-bm25>=0.2.2
+sentence-transformers>=3.3.0
+
+# LLM & Evaluation
+groq>=0.13.0
+ragas>=0.2.0
+datasets>=3.0.0
+
+# UI & Utilities
+streamlit>=1.40.0
+python-dotenv>=1.0.1
+pandas>=2.2.0
+tqdm>=4.66.0

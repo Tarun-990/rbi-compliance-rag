@@ -1,0 +1,317 @@
+[
+  {
+    "id": "q01",
+    "type": "exact_lookup",
+    "question": "Which channels are mentioned for providing the tokenization facility?",
+    "ground_truth": "mobile application, internet banking, Interactive Voice Response (IVR), or at branches / offices",
+    "source_doc": "rbi_digital_payments_card_based_transaction_2026"
+  },
+  {
+    "id": "q02",
+    "type": "exact_lookup",
+    "question": "What tests should the V-CIP infrastructure undergo to ensure its robustness?",
+    "ground_truth": "Vulnerability Assessment, Penetration testing, and a Security Audit",
+    "source_doc": "rbi_kyc_master_direction_2016"
+  },
+  {
+    "id": "q03",
+    "type": "exact_lookup",
+    "question": "According to the RBI document, at which levels should the risk assessment cover risks?",
+    "ground_truth": "entity, business line, branch, portfolio, and transaction levels",
+    "source_doc": "rbi_commercial_banks_governance_2nd_amendment_2025"
+  },
+  {
+    "id": "q04",
+    "type": "conceptual",
+    "question": "What should the scope of RBlA be in relation to a Credit Information Company (CiC)?",
+    "ground_truth": "It should be comprehensive and proportionate to the size, complexity, and risk profile of the CiC.",
+    "source_doc": "rbi_credit_information_companies_2026"
+  },
+  {
+    "id": "q05",
+    "type": "exact_lookup",
+    "question": "What is the example of a beneficiary-level limit set by a customer in the Directions?",
+    "ground_truth": "20,000 per day",
+    "source_doc": "rbi_responsible_business_conduct__5th_amendment_2026"
+  },
+  {
+    "id": "q06",
+    "type": "exact_lookup",
+    "question": "Which service delivery units are not treated as BO or BC-BT according to the chunk?",
+    "ground_truth": "ATMs, E-loBBies, Bunch Note Acceptor Machines (BNAM), and Cash Deposit Machines.",
+    "source_doc": "rbi_local_area_banks_branch_authorisation_2026"
+  },
+  {
+    "id": "q07",
+    "type": "exact_lookup",
+    "question": "What is the requirement for every NBFC regarding the establishment of a Risk Management Function?",
+    "ground_truth": "every NBFC shall establish a Risk Management Function headed by a CRO.",
+    "source_doc": "rbi_non_banking_finance_companies__2nd_amendment_2026"
+  },
+  {
+    "id": "q08",
+    "type": "exact_lookup",
+    "question": "In paragraph 14 of the RBI KYC 2nd Amendment 2025, what is the minimum amount for an occasional transaction that triggers the new clause?",
+    "ground_truth": "rupees fifty thousand",
+    "source_doc": "rbi_kyc_2nd_amendment_2025"
+  },
+  {
+    "id": "q09",
+    "type": "exact_lookup",
+    "question": "The scope of RBlA should be comprehensive and proportionate to what aspects of an ARC?",
+    "ground_truth": "the size, complexity, and risk profile of an ARC",
+    "source_doc": "rbi_asset_reconstruction_companies__2nd_amendment_2026"
+  },
+  {
+    "id": "q10",
+    "type": "exact_lookup",
+    "question": "What is the ID number associated with IDARNAGRIKSAHAKARIBANKLTD. in the provided chunk?",
+    "ground_truth": "18673157",
+    "source_doc": "rbi_bankwise_volume_credit_debit_2026"
+  },
+  {
+    "id": "q11",
+    "type": "exact_lookup",
+    "question": "What is the definition of Extremely High Risk in the Risk Exposure Matrix?",
+    "ground_truth": "Both inherent and control risks are high.",
+    "source_doc": "rbi_payments_banks_governance__2nd_amendment_2026"
+  },
+  {
+    "id": "q12",
+    "type": "exact_lookup",
+    "question": "When do the Second Amendment Directions for Small Finance Banks Governance come into effect?",
+    "ground_truth": "April 1, 2027.",
+    "source_doc": "rbi_small_finance_banks_governance_2nd_amendment_2025"
+  },
+  {
+    "id": "q13",
+    "type": "exact_lookup",
+    "question": "Within how many months of commencing operations must individual BCs and BC sub-agents complete certification and training to be eligible for engagement by another bank?",
+    "ground_truth": "Nine months.",
+    "source_doc": "rbi_commercial_banks_branch_authorisation_2026"
+  },
+  {
+    "id": "q14",
+    "type": "exact_lookup",
+    "question": "What is the email address for the NEFT Help Desk at RBI?",
+    "ground_truth": "atnefthelpdeskncc@rbi.org",
+    "source_doc": "rbi_NEFT_System_2026"
+  },
+  {
+    "id": "q15",
+    "type": "conceptual",
+    "question": "What is the primary objective of Risk-Based Internal Audit (RBIA) as described in the chunk?",
+    "ground_truth": "To provide the Board or its committees with reasonable assurance on the adequacy and effectiveness of the institution's risk management and internal control system.",
+    "source_doc": "rbi_all_india_finance_institutions_miscellaneous_2026"
+  },
+  {
+    "id": "q16",
+    "type": "exact_lookup",
+    "question": "What is the maximum limit of cash withdrawal per transaction at PoS terminals?",
+    "ground_truth": "200",
+    "source_doc": "rbi_cash_withdrawal_through_ATM_2026"
+  },
+  {
+    "id": "q17",
+    "type": "exact_lookup",
+    "question": "According to the RBI guidelines, what is the maximum transaction value for contactless payments without PIN authentication?",
+    "ground_truth": "5,000 rupees",
+    "source_doc": "rbi_digital_payments_card_based_transaction_2026"
+  },
+  {
+    "id": "q18",
+    "type": "exact_lookup",
+    "question": "According to the RBI KYC Master Direction 2016, what does the term 'Transaction' encompass?",
+    "ground_truth": "A purchase, sale, pledge, gift, transfer, delivery or arrangement thereof, including electronic or other non‑physical means; the use of a safety deposit box or any other form of safe deposit; entering into any fiduciary relationship; any payment made or received, in whole or in part, for any contractual or other legal obligation; or establishing or creating a legal person or legal arrangement.",
+    "source_doc": "rbi_kyc_master_direction_2016"
+  },
+  {
+    "id": "q19",
+    "type": "exact_lookup",
+    "question": "According to the document, what must accompany the CRO's advice in a committee approach for sanction of high value proposals?",
+    "ground_truth": "The advice of the CRO shall be supported with proper rationale and shall be duly recorded.",
+    "source_doc": "rbi_commercial_banks_governance_2nd_amendment_2025"
+  },
+  {
+    "id": "q20",
+    "type": "exact_lookup",
+    "question": "What is the minimum tenure for the appointment of the Chief Compliance Officer (CCO) and Head of Internal Audit (HIA) as per the RBI guidelines?",
+    "ground_truth": "A fixed tenure of not less than three years.",
+    "source_doc": "rbi_credit_information_companies_2026"
+  },
+  {
+    "id": "q21",
+    "type": "exact_lookup",
+    "question": "Which banks are excluded from the application of the 5th amendment directions issued by the RBI?",
+    "ground_truth": "Small Finance Banks, Payments Banks, Regional Rural Banks, and Local Area Banks",
+    "source_doc": "rbi_responsible_business_conduct__5th_amendment_2026"
+  },
+  {
+    "id": "q22",
+    "type": "exact_lookup",
+    "question": "According to the RBI regulation, which entity is responsible for arriving at the fixed component of the payment structure for Business Correspondents (BCs) and BC sub-agents?",
+    "ground_truth": "The Indian Banks' Association (IBA) through a Standing Committee set up for the purpose.",
+    "source_doc": "rbi_local_area_banks_branch_authorisation_2026"
+  },
+  {
+    "id": "q23",
+    "type": "exact_lookup",
+    "question": "When do the Second Amendment Directions, 2026 for Non-Banking Financial Companies Governance come into effect?",
+    "ground_truth": "April 1, 2027",
+    "source_doc": "rbi_non_banking_finance_companies__2nd_amendment_2026"
+  },
+  {
+    "id": "q24",
+    "type": "exact_lookup",
+    "question": "Where can the Frequently Asked Questions (FAQs) on KYC be accessed?",
+    "ground_truth": "Reserve Bank of India - Frequently Asked Questions (rbi.org.in)",
+    "source_doc": "rbi_kyc_2nd_amendment_2025"
+  },
+  {
+    "id": "q25",
+    "type": "exact_lookup",
+    "question": "According to the ARC regulations, what must the Head of Internal Audit (HIA) be independent of?",
+    "ground_truth": "The HIA must be independent of the business lines, free from conflicts of interest and business targets, and not be involved in revenue generation or area/financial performance of the ARC.",
+    "source_doc": "rbi_asset_reconstruction_companies__2nd_amendment_2026"
+  },
+  {
+    "id": "q26",
+    "type": "exact_lookup",
+    "question": "What is the volume credit for THESULTAN'SBATTERYCO -O PERATIVEURBANBANKLTD?",
+    "ground_truth": "2038",
+    "source_doc": "rbi_bankwise_volume_credit_debit_2026"
+  },
+  {
+    "id": "q27",
+    "type": "exact_lookup",
+    "question": "According to the document, what constitutes a Very High Risk classification?",
+    "ground_truth": "Medium inherent risk with high control risk.",
+    "source_doc": "rbi_payments_banks_governance__2nd_amendment_2026"
+  },
+  {
+    "id": "q28",
+    "type": "exact_lookup",
+    "question": "What does a High Risk cell represent in the Risk Exposure Matrix?",
+    "ground_truth": "High inherent risk with low control risk.",
+    "source_doc": "rbi_small_finance_banks_governance_2nd_amendment_2025"
+  },
+  {
+    "id": "q29",
+    "type": "exact_lookup",
+    "question": "Which paragraph in the RBI guidelines requires deletion of the words 'directly or through Business Facilitators / Correspondents'?",
+    "ground_truth": "Paragraph 64",
+    "source_doc": "rbi_commercial_banks_branch_authorisation_2026"
+  },
+  {
+    "id": "q30",
+    "type": "exact_lookup",
+    "question": "What is the maximum charge (excluding GST) for outward NEFT transactions above 1 lakh and up to 2 lakhs?",
+    "ground_truth": "15",
+    "source_doc": "rbi_NEFT_System_2026"
+  },
+  {
+    "id": "q31",
+    "type": "exact_lookup",
+    "question": "According to the document, what inherent and control risk levels are associated with a Very High Risk classification?",
+    "ground_truth": "Medium inherent risk with high control risk",
+    "source_doc": "rbi_all_india_finance_institutions_miscellaneous_2026"
+  },
+  {
+    "id": "q32",
+    "type": "exact_lookup",
+    "question": "What is the limit increased to for full-KYC PPIs as per the RBI notification in the chunk?",
+    "ground_truth": "2 lakh",
+    "source_doc": "rbi_cash_withdrawal_through_ATM_2026"
+  },
+  {
+    "id": "q33",
+    "type": "exact_lookup",
+    "question": "Which consumer devices are considered 'identified devices' for the cardholder facility?",
+    "ground_truth": "Mobile phones, tablets, laptops, desktops, wearables (wrist watches, bands, etc.), Internet of Things (IoT) devices, etc.",
+    "source_doc": "rbi_digital_payments_card_based_transaction_2026"
+  },
+  {
+    "id": "q34",
+    "type": "exact_lookup",
+    "question": "What action must a Real Estate entity take if the validity of the CDD documents available with it has expired at the time of periodic updation of KYC?",
+    "ground_truth": "The RE shall undertake the KYC process equivalent to that applicable for onboarding a new customer.",
+    "source_doc": "rbi_kyc_master_direction_2016"
+  },
+  {
+    "id": "q35",
+    "type": "exact_lookup",
+    "question": "According to paragraph 33A of the RBI Commercial Banks Governance 2nd Amendment 2025, what three control functions must a bank establish?",
+    "ground_truth": "Risk Management, Compliance and Internal Audit functions",
+    "source_doc": "rbi_commercial_banks_governance_2nd_amendment_2025"
+  },
+  {
+    "id": "q36",
+    "type": "exact_lookup",
+    "question": "According to the chunk, what is the minimum tenure of staff in the Internal Audit Function?",
+    "ground_truth": "not less than three years",
+    "source_doc": "rbi_credit_information_companies_2026"
+  },
+  {
+    "id": "q37",
+    "type": "exact_lookup",
+    "question": "What is the cooling period for exercising customer controls for TPM?",
+    "ground_truth": "24 hours",
+    "source_doc": "rbi_responsible_business_conduct__5th_amendment_2026"
+  },
+  {
+    "id": "q38",
+    "type": "exact_lookup",
+    "question": "Within how many months of the start of operations must individual BCs and BC sub-agents obtain Advanced BC Certification from the Indian Institute of Banking & Finance?",
+    "ground_truth": "nine months",
+    "source_doc": "rbi_local_area_banks_branch_authorisation_2026"
+  },
+  {
+    "id": "q39",
+    "type": "exact_lookup",
+    "question": "What is the minimum tenure required for a CCO or HIA in an NBFC as per the RBI amendment?",
+    "ground_truth": "not less than three years",
+    "source_doc": "rbi_non_banking_finance_companies__2nd_amendment_2026"
+  },
+  {
+    "id": "q40",
+    "type": "exact_lookup",
+    "question": "What is the reference name given to the 2016 KYC Directions issued by RBI?",
+    "ground_truth": "MasterDirection",
+    "source_doc": "rbi_kyc_2nd_amendment_2025"
+  },
+  {
+    "id": "q41",
+    "type": "unanswerable",
+    "question": "What is the SEBI penalty for insider trading violations by mutual fund managers?",
+    "ground_truth": "I cannot answer this based on the provided RBI regulatory documents, as SEBI insider trading penalties are outside the scope of this corpus.",
+    "source_doc": "OUT_OF_SCOPE"
+  },
+  {
+    "id": "q42",
+    "type": "unanswerable",
+    "question": "What is the US Federal Reserve's current Reserve Requirement Ratio for commercial banks?",
+    "ground_truth": "I cannot answer this based on the provided RBI regulatory documents, as US Federal Reserve requirements are outside the scope of this corpus.",
+    "source_doc": "OUT_OF_SCOPE"
+  },
+  {
+    "id": "q43",
+    "type": "unanswerable",
+    "question": "What are the income tax slab rates under India's New Tax Regime for FY 2026-27?",
+    "ground_truth": "I cannot answer this based on the provided RBI regulatory documents, as income tax slab rates are governed by tax laws outside this corpus.",
+    "source_doc": "OUT_OF_SCOPE"
+  },
+  {
+    "id": "q44",
+    "type": "unanswerable",
+    "question": "What is the minimum capital requirement under the EU GDPR for a data protection officer?",
+    "ground_truth": "I cannot answer this based on the provided RBI regulatory documents, as EU GDPR rules are outside the scope of this corpus.",
+    "source_doc": "OUT_OF_SCOPE"
+  },
+  {
+    "id": "q45",
+    "type": "unanswerable",
+    "question": "What is the maximum LTV ratio allowed by the RBI for gold loans to agriculture farmers in 2026?",
+    "ground_truth": "I cannot answer this based on the provided RBI regulatory documents if it is not explicitly stated in the indexed PDFs.",
+    "source_doc": "OUT_OF_SCOPE"
+  }
+]
