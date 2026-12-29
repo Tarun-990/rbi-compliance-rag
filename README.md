@@ -49,6 +49,19 @@ To know if an AI compliance assistant is actually trustworthy, we score every ve
 ### Architecture
 <img width="3608" height="4324" alt="tarun-990-rbi-compliance-rag-diagram" src="https://github.com/user-attachments/assets/e4b19963-1254-49c0-aca2-3e02a12d113c" />
 
+### 💬 Live Q&A with Source Citations (v2 — Hybrid Search)
+<img width="1920" height="1729" alt="screencapture-192-168-31-2-8501-2026-12-29-12_53_42" src="https://github.com/user-attachments/assets/f3545e55-4403-4065-8a65-e392a180d98b" />
+Answering the Chief Compliance Officer (CCO) tenure question with exact regulatory citations and expandable retrieved context chunks.
+
+### 📊 RAGAS Quality Metrics Across Pipeline Versions (v0 → v3)
+<img width="1094" height="700" alt="2026-12-29T12-56_chart" src="https://github.com/user-attachments/assets/6ee84350-8ea6-4913-80dc-dab6e1c94094" />
+Stacked comparison of Faithfulness, Context Recall, Context Precision, and Answer Relevancy across all 45 golden questions.
+
+### ⚡ Average Response Latency Trade-off (ms)
+<img width="1094" height="700" alt="2026-12-29T12-59_chart" src="https://github.com/user-attachments/assets/721aecd2-0c60-4433-a42e-d15919e9b0d0" />
+End-to-end latency comparison showing v1 as the fastest (2.8s), v2 as the best balance (4.3s), and v3 at 16.2s due to CPU cross-encoder reranking.
+
+
 ## 🛠️ Tech Stack
 
 * **LLM Generation & Evaluation Judge:** Google Gemini (`gemini-3.5-flash-lite`)
