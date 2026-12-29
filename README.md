@@ -46,6 +46,8 @@ To know if an AI compliance assistant is actually trustworthy, we score every ve
   * *Production takeaway:* Use **`v2`** for fast everyday Q&A, and **`v3`** (or a GPU-accelerated reranker) for high-stakes compliance checks where precision matters most.
 
 ---
+### Architecture
+<img width="3608" height="4324" alt="tarun-990-rbi-compliance-rag-diagram" src="https://github.com/user-attachments/assets/e4b19963-1254-49c0-aca2-3e02a12d113c" />
 
 ## 🛠️ Tech Stack
 
