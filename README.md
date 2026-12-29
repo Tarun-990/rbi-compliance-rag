@@ -132,12 +132,5 @@ python -m eval.run_ragas --mode v3
 
 ---
 
-## 📸 Sample Output
 
-> **Q:** *What is the minimum tenure for the appointment of the Chief Compliance Officer (CCO)?*
->
-> **A:** *Based on the provided RBI regulatory documents, the Chief Compliance Officer (CCO) shall ordinarily be appointed or designated for a fixed tenure of not less than three years and shall be eligible for reappointment.*
->
-> **Sources:** `rbi_asset_reconstruction_companies___2nd_amendment_2026`, `rbi_credit_information_companies_2026`, `rbi_all_india_finance_institutions_miscellaneous_2026`, `rbi_small_finance_banks_governance_2nd_amendment_2025`
----
 
