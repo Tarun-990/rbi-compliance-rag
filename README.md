@@ -46,6 +46,8 @@ To know if an AI compliance assistant is actually trustworthy, we score every ve
   * *Production takeaway:* Use **`v2`** for fast everyday Q&A, and **`v3`** (or a GPU-accelerated reranker) for high-stakes compliance checks where precision matters most.
 
 ---
+
+
 ### Architecture
 <img width="3608" height="4324" alt="tarun-990-rbi-compliance-rag-diagram" src="https://github.com/user-attachments/assets/e4b19963-1254-49c0-aca2-3e02a12d113c" />
 
@@ -132,5 +134,16 @@ python -m eval.run_ragas --mode v3
 
 ---
 
+## License
+
+The code in this repository is released under the [MIT License](LICENSE).
+
+**The RBI circulars in `data/` are not covered by that license.** They are
+official publications of the Reserve Bank of India, reproduced here for
+research and evaluation purposes only, and remain subject to the RBI's
+[Terms of Use](https://www.rbi.org.in/Scripts/term_cond.aspx). This project is
+not affiliated with or endorsed by the Reserve Bank of India.
+
+Nothing in this repository is legal, regulatory or compliance advice.
 
 
