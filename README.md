@@ -102,30 +102,47 @@ rbi-compliance-rag/
 
 ---
 
-### 🚀 Quickstart
-Requires Python 3.10+ and roughly 3 GB of free disk space for the model weights and the local vector store. No GPU required, though the v3 reranker is noticeably faster on one.
+## 🚀 Quickstart
+
+> Requires Python 3.10+ and roughly 3 GB of free disk space for the model
+> weights and the local vector store. No GPU required, though the `v3`
+> reranker is noticeably faster on one.
 
 ### 1. Clone & install dependencies
+```bash
 git clone https://github.com/Tarun-990/rbi-compliance-rag.git
 cd rbi-compliance-rag
 python -m venv venv
 venv\Scripts\activate   # On macOS/Linux: source venv/bin/activate
 pip install -r requirements.txt
-### 2. Add your API key
-Create a .env file in the project root:
+```
 
+### 2. Add your API key
+Create a `.env` file in the project root:
+```env
 GEMINI_API_KEY=your_api_key_here
-GEMINI_API_KEY is required — it powers both answer generation (src/generator.py) and the RAGAS judge (eval/run_ragas.py).
+```
+
+`GEMINI_API_KEY` is required — it powers both answer generation (`src/generator.py`)
+and the RAGAS judge (`eval/run_ragas.py`).
 
 Two optional keys:
+- `GROQ_API_KEY` — only needed if you want to regenerate the golden set with
+  `eval/build_golden_set.py`. The committed `eval/golden_set.json` already contains
+  all 45 questions, so you can skip this.
+- `QDRANT_URL` + `QDRANT_API_KEY` — set *both* to use a hosted Qdrant cluster
+  instead of the local on-disk store. Leave them unset for local mode.
 
-GROQ_API_KEY — only needed if you want to regenerate the golden set with eval/build_golden_set.py. The committed eval/golden_set.json already contains all 45 questions, so you can skip this.
-QDRANT_URL + QDRANT_API_KEY — set both to use a hosted Qdrant cluster instead of the local on-disk store. Leave them unset for local mode.
 ### 3. Build the vector indexes
-This step is required before the app will run. The Qdrant store lives at data/qdrant_db/ and is gitignored, so a fresh clone has no index. The RBI PDFs (data/raw/) and their parsed Markdown (data/processed/) are committed, so you don't need to download anything.
 
-Run both scripts from the repository root:
+**This step is required before the app will run.** The Qdrant store lives at
+`data/qdrant_db/` and is gitignored, so a fresh clone has no index. The RBI
+PDFs (`data/raw/`) and their parsed Markdown (`data/processed/`) *are* committed,
+so you don't need to download anything.
 
+Run both scripts from the **repository root**:
+
+```bash
 # v0 — fixed-size chunking (512 chars / 64 overlap, 469 chunks)
 # Parses data/raw/*.pdf -> data/processed/*.md + chunks_v0.json
 # Indexes into Qdrant collection `rbi_baseline_v0`
@@ -135,26 +152,50 @@ python -m src.ingest --mode v0
 # Reads the cached data/processed/*.md -> chunks_v1.json
 # Indexes into Qdrant collection `rbi_semantic_v1`
 python -m src.ingest_v1
-Notes:
+```
 
-Run these from the repo root. src/ingest_v1.py resolves data/processed relative to the current working directory.
-Close the Streamlit app first. Local Qdrant takes an exclusive lock on data/qdrant_db/, so ingestion will fail while the app is holding it open.
-The first run downloads the BAAI/bge-small-en-v1.5 embedding model (~130 MB). The v3 reranker (BAAI/bge-reranker-base, ~1.1 GB) downloads lazily the first time you select v3 in the app.
-src/ingest.py --mode v0 re-parses all 16 PDFs with PyMuPDF, which takes a few minutes. src/ingest_v1.py skips parsing and only re-chunks, so it is much faster.
-⚠️ Do not run python -m src.ingest --mode v1. That is the deliberately naive v1_raw experiment from the results table (MarkdownNodeParser alone, 87 oversized chunks). It writes to the same collection and the same chunks_v1.json as src/ingest_v1.py, so it will silently overwrite the tuned v1 index that v2 and v3 depend on. If you do run it to reproduce the v1_raw row, re-run python -m src.ingest_v1 afterwards to restore the tuned index.
+Notes:
+- **Run these from the repo root.** `src/ingest_v1.py` resolves `data/processed`
+  relative to the current working directory.
+- **Close the Streamlit app first.** Local Qdrant takes an exclusive lock on
+  `data/qdrant_db/`, so ingestion will fail while the app is holding it open.
+- The first run downloads the `BAAI/bge-small-en-v1.5` embedding model
+  (~130 MB). The `v3` reranker (`BAAI/bge-reranker-base`, ~1.1 GB) downloads
+  lazily the first time you select v3 in the app.
+- `src/ingest.py --mode v0` re-parses all 16 PDFs with PyMuPDF, which takes a
+  few minutes. `src/ingest_v1.py` skips parsing and only re-chunks, so it is much faster.
+
+> ⚠️ **Do not run `python -m src.ingest --mode v1`.** That is the deliberately
+> naive `v1_raw` experiment from the results table (`MarkdownNodeParser` alone,
+> 87 oversized chunks). It writes to the *same* collection and the *same*
+> `chunks_v1.json` as `src/ingest_v1.py`, so it will silently overwrite the
+> tuned v1 index that v2 and v3 depend on. If you do run it to reproduce the
+> `v1_raw` row, re-run `python -m src.ingest_v1` afterwards to restore the tuned index.
 
 ### 4. Launch the Streamlit app
+```bash
 streamlit run app.py
-Use the mode selector to switch between v0–v3. Switching modes reloads the retriever, and selecting v3 for the first time triggers the reranker download.
+```
+
+Use the mode selector to switch between v0–v3. Switching modes reloads the
+retriever, and selecting v3 for the first time triggers the reranker download.
 
 ### 5. (Optional) Re-run evaluations
-Each run makes roughly 90 Gemini calls (one generation and one judge pass per question) and will take several minutes. --mode v1 evaluates the tuned header-aware index built in step 3.
 
+Each run makes roughly 90 Gemini calls (one generation and one judge pass per
+question) and will take several minutes. `--mode v1` evaluates the **tuned**
+header-aware index built in step 3.
+
+```bash
 python -m eval.run_ragas --mode v0
 python -m eval.run_ragas --mode v1
 python -m eval.run_ragas --mode v2
 python -m eval.run_ragas --mode v3
-Results are written to eval/results/results_<mode>.csv, which is what the app's Evaluation Dashboard reads.
+```
+
+Results are written to `eval/results/results_<mode>.csv`, which is what the
+app's Evaluation Dashboard reads.
+
 ## License
 
 The code in this repository is released under the [MIT License](LICENSE).
